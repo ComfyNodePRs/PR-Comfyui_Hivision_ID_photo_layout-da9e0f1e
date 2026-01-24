@@ -1,0 +1,5 @@
+custom_nodes/
+└── Comfyui_Hivision_ID_photo_layout/
+    ├── Comfyui_Hivision_ID_photo_layout.py
+    ├── __init__.py
+    └── README.md
