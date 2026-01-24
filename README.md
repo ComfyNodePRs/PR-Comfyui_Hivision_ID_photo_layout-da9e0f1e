@@ -1,0 +1,2 @@
+# Comfyui_Hivision_ID_photo_layout
+Comfyui_Hivision_ID_photo_layout  在Hivision_ID_photo基础上升级，更好运用在商业案例上，解决无法控制画布尺寸和证件照之间的间距问题，从而更好的落地商业项目扩展插件。
